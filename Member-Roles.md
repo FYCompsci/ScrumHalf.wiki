@@ -1,12 +1,19 @@
 ## Scrum Master | Matthew Wang
 * Ensures that everybody is on task, sets sprint cycle backlog goals, and manages the team. 
 * Assists in coding.
+* Learn about classes in JavaScript 
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
+* Learn about classes in JavaScript 
+* Create initial player movement (left, right, and jump)
 
 ## Environment Developer | Aidan Heney
 * Handles environment mechanics, such as platforms, enemies, and coins.
+* Learn about classes in JavaScript 
+* Create initial environment (ground floor and platform, collision detection)
+* Create platform class that takes parameters (x,y,height,width,img-type)
 
 ## Resources Manager | Saeed Khan
 * Handles finding images, music, and touching up the website
+* Find resources for player, platforms, and ground
