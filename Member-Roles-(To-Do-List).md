@@ -1,7 +1,8 @@
 ## Scrum Master | Matthew Wang
 * Ensures that everybody is on task, sets sprint cycle backlog goals, and manages the team. 
 * Assists in coding.
-* Learn about classes in JavaScript 
+* Learn about classes in JavaScript
+* Develop initial game screen/ start game button.
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
