@@ -9,12 +9,19 @@
 * ~~Develop map rendering function~~
 * ~~Cover for Isaac~~
 
+### Mar. 2nd
+* Fix Collision Detection on Player/Blocks
+* Start adhering to OOP and make classes
+
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
 ### Feb. 29
 
 * Learn about classes in JavaScript 
 * ~~Create initial player movement (left, right, and jump) (Player is 50px by 100px)~~ Covered by Matt
+
+### Mar. 2nd
+* Fix Jump to work according to specs (only 1 jump per "in air time")
 
 ## Environment Developer | Aidan Heney
 * Handles environment mechanics, such as platforms, enemies, and coins.
@@ -24,8 +31,14 @@
 * Create initial environment (ground floor and platform, collision detection)
 * Create platform class that takes parameters (x,y,height,width,img-type) (default repeating image is 50px by 50px)
 
+### Mar. 2nd
+* Create interactive map object puzzle (puzzle class)
+
 ## Resources Manager | Saeed Khan
 * Handles finding images, music, and touching up the website
 ### Feb. 29
 
 * Find resources for player, platforms, sky, and ~~ground~~
+
+### Mar. 2nd
+* Find resources for player (now 25px wide by 50 px tall), platforms, possible sky, and puzzle pieces (the last three are all 50 * 50)
