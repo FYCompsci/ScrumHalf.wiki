@@ -11,7 +11,7 @@
 
 ### Mar. 2nd
 * Fix Collision Detection on Player/Blocks
-* Start adhering to OOP and make classes
+* ~~Start adhering to OOP and make block classes~~
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
