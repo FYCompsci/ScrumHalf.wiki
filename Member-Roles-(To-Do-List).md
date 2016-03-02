@@ -12,6 +12,7 @@
 ### Mar. 2nd
 * Fix Collision Detection on Player/Blocks
 * ~~Start adhering to OOP and make block classes~~
+* ~~Add map scrolling~~
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
