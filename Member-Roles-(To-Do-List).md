@@ -5,15 +5,16 @@
 ### Feb. 29
 
 * Learn about classes in JavaScript
-* Develop initial game screen/ start game button.
+* ~~Develop initial game screen/ start game button.~~
 * ~~Develop map rendering function~~
+* ~~Cover for Isaac~~
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
 ### Feb. 29
 
 * Learn about classes in JavaScript 
-* Create initial player movement (left, right, and jump) (Player is 50px by 100px)
+* ~~Create initial player movement (left, right, and jump) (Player is 50px by 100px)~~ Covered by Matt
 
 ## Environment Developer | Aidan Heney
 * Handles environment mechanics, such as platforms, enemies, and coins.
@@ -27,4 +28,4 @@
 * Handles finding images, music, and touching up the website
 ### Feb. 29
 
-* Find resources for player, platforms, sky, and ground
+* Find resources for player, platforms, sky, and ~~ground~~
