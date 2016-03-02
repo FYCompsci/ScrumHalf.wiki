@@ -27,4 +27,4 @@
 * Handles finding images, music, and touching up the website
 ### Feb. 29
 
-* Find resources for player, platforms, and ground
+* Find resources for player, platforms, sky, and ground
