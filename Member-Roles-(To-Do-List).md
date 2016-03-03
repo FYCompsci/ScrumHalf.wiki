@@ -10,7 +10,7 @@
 * ~~Cover for Isaac~~
 
 ### Mar. 2nd
-* Fix Collision Detection on Player/Blocks
+* ~~Fix Collision Detection on Player/Blocks~~
 * ~~Start adhering to OOP and make block classes~~
 * ~~Add map scrolling~~
 
