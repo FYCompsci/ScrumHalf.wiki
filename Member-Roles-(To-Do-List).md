@@ -13,6 +13,8 @@
 * ~~Fix Collision Detection on Player/Blocks~~
 * ~~Start adhering to OOP and make block classes~~
 * ~~Add map scrolling~~
+* ~~Develop text rendering function~~
+* ~~Create a few maps~~
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
