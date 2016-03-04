@@ -15,6 +15,7 @@
 * ~~Add map scrolling~~
 * ~~Develop text rendering function~~
 * ~~Create a few maps~~
+* ~~Adds in lives function~~
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
