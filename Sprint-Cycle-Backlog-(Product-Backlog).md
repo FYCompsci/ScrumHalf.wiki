@@ -2,21 +2,22 @@
 
 ## Game Design
 * Platformer
-* Side-scrolling
+* ~~Side-scrolling~~
 * Has Levels
 * Collect Puzzle to Advance to Next Level; Then, a full picture is made!
 * Obstacles on the game map
 * Enemies are also on the map, blocking your way
-* Lives, after 3 lives you have to restart game. After each level, lives are replenished. 
+* ~~Lives, after 3 lives you have to restart game. After each level, lives are replenished. ~~
 
 ## Coding
 * Template
 * Player Movement (~~Left, Right~~, Jump/Up, Collision Detection). Requires player class.
-* Platforms (placed collision detection obstacles). Requires platform class.
+* ~~Platforms (placed collision detection obstacles). Requires platform class.~~
 * Enemies (spawned moving obstacles). Requires enemy base class, and possible subclasses.
 * Puzzle pieces (spawned collectible objects). Requires puzzle piece class, and possible subclasses.
 * ~~Map Rendering (Takes in array and renders map)~~
-* Map-changing (Edge of the map equals new loaded map)
+* ~~Text Rendering (Takes in array and renders text)~~
+* ~~Map-changing (Edge of the map equals new loaded map)~~
 
 ## Resources
 * Player Design
