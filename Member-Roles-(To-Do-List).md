@@ -45,4 +45,4 @@
 * Find resources for player, platforms, sky, and ~~ground~~
 
 ### Mar. 2nd
-* Find resources for player (now 25px wide by 50 px tall), platforms, possible sky, and puzzle pieces (the last three are all 50 * 50)
+* Find resources for player (now 25px wide by 50 px tall), platforms, ladders, possible sky, and puzzle pieces (the last four are all 50 * 50)
