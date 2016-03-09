@@ -20,7 +20,7 @@
 ### Mar. 8th
 * Create ladder class/working block
 * ~~Create Dynamic Player Switching~~
-* Reset Game Button
+* ~~Reset Game Button~~
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
