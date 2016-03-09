@@ -18,7 +18,7 @@
 * ~~Adds in lives function~~
 
 ### Mar. 8th
-* Create ladder class/working block
+* ~~Create ladder class/working block~~
 * ~~Create Dynamic Player Switching~~
 * ~~Reset Game Button~~
 
