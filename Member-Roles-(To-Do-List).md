@@ -19,6 +19,7 @@
 
 ### Mar. 8th
 * Create ladder class/working block
+* ~~Create Dynamic Player Switching~~
 * Reset Game Button
 
 ## Player Developer | Isaac Ng
@@ -60,5 +61,5 @@
 ### March. 8th
 * Fix Ladder to be transparent
 * Create puzzle and puzzle pieces
-* Adjust Kirby sprites to fit player type, and rename resource file structure
+* ~~Adjust Kirby sprites to fit player type~~, and rename resource file structure
 * Possibly find a new sky
