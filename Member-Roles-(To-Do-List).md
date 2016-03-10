@@ -55,6 +55,9 @@
 ### Mar. 8th
 * Create interactive map object puzzle (puzzle class)
 
+### Mar. 10th
+* Create interactive map object puzzle (puzzle class) (Matt's already done most of the work; you just need to do collect = remove from map -- Matt)
+
 ## Resources Manager | Saeed Khan
 * Handles finding images, music, and touching up the website
 
