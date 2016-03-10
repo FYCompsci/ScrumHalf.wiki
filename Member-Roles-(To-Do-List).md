@@ -22,6 +22,9 @@
 * ~~Create Dynamic Player Switching~~
 * ~~Reset Game Button~~
 
+### Mar. 10th
+* ~~Create Fire Block~~
+
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
 ### Feb. 29
@@ -33,6 +36,9 @@
 * Fix Jump to work according to specs (only 1 jump per "in air time")
 
 ### Mar. 8th
+* Fix Jump to work according to specs (only 1 jump per "in air time")
+
+### Mar. 10th
 * Fix Jump to work according to specs (only 1 jump per "in air time")
 
 ## Environment Developer | Aidan Heney
@@ -63,3 +69,10 @@
 * Create puzzle and puzzle pieces
 * ~~Adjust Kirby sprites to fit player type~~, and rename resource file structure
 * Possibly find a new sky
+
+### March. 8th
+* Fix Ladder to be Transparent
+* Create puzzle and puzzle pieces
+* Find puzzle block
+* Find Fire Block
+* Find new sky (optional)
