@@ -24,6 +24,7 @@
 
 ### Mar. 10th
 * ~~Create Fire Block~~
+* ~~Create Puzzle Block + Puzzle collection system~~
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
@@ -56,7 +57,7 @@
 * Create interactive map object puzzle (puzzle class)
 
 ### Mar. 10th
-* Create interactive map object puzzle (puzzle class) (Matt's already done most of the work; you just need to do collect = remove from map -- Matt)
+* ~~Create interactive map object puzzle (puzzle class) (Matt's already done most of the work; you just need to do collect = remove from map -- Matt)~~ Covered by Matt
 
 ## Resources Manager | Saeed Khan
 * Handles finding images, music, and touching up the website
