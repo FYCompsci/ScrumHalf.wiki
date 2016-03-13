@@ -25,6 +25,7 @@
 ### Mar. 10th
 * ~~Create Fire Block~~
 * ~~Create Puzzle Block + Puzzle collection system~~
+* ~~Create animated player models~~
 
 ## Player Developer | Isaac Ng
 * Handles player mechanics, such as moving, jumping, etc.
