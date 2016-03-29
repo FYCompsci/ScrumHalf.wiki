@@ -30,6 +30,7 @@
 
 ## Player Developer | Isaac Ng
 - [ ] Handles player mechanics, such as moving, jumping, etc.
+
 ### Feb. 29
 
 - [x] Learn about classes in JavaScript 
