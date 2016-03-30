@@ -11,9 +11,14 @@
 
 # Tasks
 
+## Scrum Work
+* Burndown Chart
+* Wiki and detailing
+
+
 ## Coding
 * Object-Oriented Design & ECMA6 Classes
-* Start Game Button
+* Start Game/Reset Button
 * Player Movement ( Left, Right , Jump/Up, Collision Detection ). Requires player class. 
 * Platforms (placed collision detection obstacles). Requires platform class. 
 * Ladders (Moving up and down blocks). Requires Block class.
@@ -31,3 +36,4 @@
 * Non interactive Map Elements (Platforms, Blocks, etc.)
 * Interactive Map Elements (Enemies)
 * Music
+* Resource Bar (Lives, Puzzle Pieces)
