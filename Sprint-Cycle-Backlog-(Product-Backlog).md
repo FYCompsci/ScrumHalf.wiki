@@ -9,6 +9,8 @@
 * Enemies are also on the map, blocking your way
 * Lives, after 3 lives you have to restart game. After each level, lives are replenished. 
 
+# Tasks
+
 ## Coding
 * Player Movement ( Left, Right , Jump/Up, Collision Detection ). Requires player class. 
 * Platforms (placed collision detection obstacles). Requires platform class. 
@@ -19,9 +21,11 @@
 * Map Rendering (Takes in array and renders map) 
 * Text Rendering (Takes in array and renders text) 
 * Map-changing (Edge of the map equals new loaded map) 
+* Lives and dying
 
 ## Resources
 * Player Design
 * Puzzle Pieces
-* Non interactable Map Elements (trees, sky, clouds)
-* Interactable Map Elements (Platforms, pits, maybe enemies)
+* Non interactive Map Elements (Platforms, Blocks, etc.)
+* Interactive Map Elements (Enemies)
+* Music
