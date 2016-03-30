@@ -10,9 +10,10 @@
 * Lives, after 3 lives you have to restart game. After each level, lives are replenished. 
 
 ## Coding
-* Template
 * Player Movement ( Left, Right , Jump/Up, Collision Detection ). Requires player class. 
 * Platforms (placed collision detection obstacles). Requires platform class. 
+* Ladders (Moving up and down blocks). Requires Block class.
+* Obstacles (Obstacles that stop player movement). Requires Block Class.
 * Enemies (spawned moving obstacles). Requires enemy base class, and possible subclasses.
 * Puzzle pieces (spawned collectible objects). Requires puzzle piece class, and possible subclasses. 
 * Map Rendering (Takes in array and renders map) 
@@ -22,6 +23,5 @@
 ## Resources
 * Player Design
 * Puzzle Pieces
-* Map Elements (Outside)
 * Non interactable Map Elements (trees, sky, clouds)
 * Interactable Map Elements (Platforms, pits, maybe enemies)
