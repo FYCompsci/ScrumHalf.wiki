@@ -28,6 +28,10 @@
 - [x] Create animated player models
 - [x] Adds Death Alerts
 
+### Mar. 30th 
+- [ ] Create Burndown Chart
+- [ ] Add Audio Framework
+
 ## Player Developer | Isaac Ng
 - [ ] Handles player mechanics, such as moving, jumping, etc.
 
@@ -62,6 +66,11 @@
 ### Mar. 10th
 - [x] Create interactive map object puzzle (puzzle class) (Matt's already done most of the work; you just need to do collect = remove from map -- Matt) **Covered by Matt**
 
+- [ ] Make an Enemy Class
+
+### Mar. 30th
+- [ ] Make an Enemy Class
+
 ## Resources Manager | Saeed Khan
 - [ ] Handles finding images, music, and touching up the website
 
@@ -77,9 +86,13 @@
 - [x] Adjust Kirby sprites to fit player type, and rename resource file structure
 - [ ] Possibly find a new sky
 
-### March. 8th
+### March. 10th
 - [ ] Fix Ladder to be Transparent
 - [ ] Create puzzle and puzzle pieces
 - [ ] Find puzzle block
 - [ ] Find Fire Block
 - [ ] Find new sky (optional)
+
+### Mar. 30th 
+- [ ] Add Ladder, Fire, Puzzle, and possible enemy images
+- [ ] Possibly find music files
