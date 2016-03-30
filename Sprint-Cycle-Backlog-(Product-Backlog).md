@@ -12,6 +12,7 @@
 # Tasks
 
 ## Coding
+* Object-Oriented Design & ECMA6 Classes
 * Player Movement ( Left, Right , Jump/Up, Collision Detection ). Requires player class. 
 * Platforms (placed collision detection obstacles). Requires platform class. 
 * Ladders (Moving up and down blocks). Requires Block class.
