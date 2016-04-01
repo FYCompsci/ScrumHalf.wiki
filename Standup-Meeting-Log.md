@@ -10,3 +10,9 @@ Discussed to-do projects for each person:
 * Saeed: Finish up images for Ladder, Puzzles, Fire, and possible enemies.
 * Isaac & Aidan: Create a working enemy
 * Matt: Burndown Chart + Audio Framework + Scrum Master routine
+
+## April 1st
+Discussed more projects each person to do, for everything up.
+* Saeed: Get images for enemies, hearts, and get menu screen music
+* Isaac & Aidan: Finish up enemy
+* Matt: Finish Burndown Chart + Add Levels + Puzzle/Heart rendering
