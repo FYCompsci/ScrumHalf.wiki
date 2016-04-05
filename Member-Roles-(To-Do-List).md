@@ -1,7 +1,7 @@
 ## Scrum Master | Matthew Wang
-- [ ] Ensures that everybody is on task, sets sprint cycle backlog goals, and manages the team. 
-- [ ] Manages GitHub repository and wiki.
-- [ ] Assists in coding.
+- [x] Ensures that everybody is on task, sets sprint cycle backlog goals, and manages the team. 
+- [x] Manages GitHub repository and wiki.
+- [x] Assists in coding.
 
 ### Feb. 29
 - [x] Learn about classes in JavaScript
@@ -33,7 +33,7 @@
 - [x] Add Audio Framework
 
 ## Player Developer | Isaac Ng
-- [ ] Handles player mechanics, such as moving, jumping, etc.
+- [x] Handles player mechanics, such as moving, jumping, etc.
 
 ### Feb. 29
 
@@ -50,7 +50,7 @@
 - [x] Fix Jump to work according to specs (only 1 jump per "in air time")
 
 ## Environment Developer | Aidan Heney
-- [ ] Handles environment mechanics, such as platforms, enemies, and coins.
+- [x] Handles environment mechanics, such as platforms, enemies, and coins.
 
 ### Feb. 29
 - [ ] Learn about classes in JavaScript 
@@ -72,7 +72,7 @@
 - [ ] Make an Enemy Class
 
 ## Resources Manager | Saeed Khan
-- [ ] Handles finding images, music, and touching up the website
+- [x] Handles finding images, music, and touching up the website
 
 ### Feb. 29
 - [ ] Find resources for player, platforms, sky, and ground
