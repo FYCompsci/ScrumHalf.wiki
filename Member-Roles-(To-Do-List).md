@@ -29,8 +29,8 @@
 - [x] Adds Death Alerts
 
 ### Mar. 30th 
-- [ ] Create Burndown Chart
-- [ ] Add Audio Framework
+- [x] Create Burndown Chart
+- [x] Add Audio Framework
 
 ## Player Developer | Isaac Ng
 - [ ] Handles player mechanics, such as moving, jumping, etc.
@@ -87,12 +87,12 @@
 - [ ] Possibly find a new sky
 
 ### March. 10th
-- [ ] Fix Ladder to be Transparent
-- [ ] Create puzzle and puzzle pieces
-- [ ] Find puzzle block
-- [ ] Find Fire Block
+- [x] Fix Ladder to be Transparent
+- [x] Create puzzle and puzzle pieces
+- [x] Find puzzle block
+- [x] Find Fire Block
 - [ ] Find new sky (optional)
 
 ### Mar. 30th 
-- [ ] Add Ladder, Fire, Puzzle, and possible enemy images
-- [ ] Possibly find music files
+- [x] Add Ladder, Fire, Puzzle, and possible enemy images
+- [x] Possibly find music files
